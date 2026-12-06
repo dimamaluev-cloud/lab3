@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Валидация</title>
+</head>
+<body>
+  <!-- Поля формы. id нужен, чтобы JS нашёл поле по имени -->
+  <p>ФИО: <input id="fio"></p>
+  <p>Группа: <input id="group"></p>
+  <p>Телефон: <input id="phone"></p>
+  <p>E-mail: <input id="email"></p>
+  <p>Дата (ГГГГ-ММ-ДД): <input id="date"></p>
+  <p>URI: <input id="uri"></p>
+
+  <!-- По клику вызывается функция validate из validation.js -->
+  <button onclick="validate()">Проверить</button>
+
+  <!-- Сюда JS выведет результат -->
+  <pre id="result"></pre>
+
+  <!-- Подключаем наш скрипт. Он стоит в конце, чтобы поля уже существовали -->
+  <script src="validation.js"></script>
+</body>
+</html>
